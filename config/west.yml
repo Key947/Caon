@@ -3,16 +3,16 @@ manifest:
   # ZMK Remotes
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-  # McTech OLED Support (Personal Fork)
+  # McTech OLED (Personal Fork)
     - name: Key947
       url-base: https://github.com/Key947
   projects:
-  # ZMK Remotes
+  # ZMK Remote
     - name: zmk
       remote: zmkfirmware
       revision: v0.3.0
       import: app/west.yml
-  # McTech OLED Support (Personal Fork)
+  # McTech OLED (Personal Fork)
     - name: zmk-nice-oled
       remote: Key947
       revision: main
