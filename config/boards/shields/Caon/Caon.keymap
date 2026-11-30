@@ -1,4 +1,4 @@
-#define ZMK_POINTING_DEFAULT_MOVE_VAL 2000
+#define ZMK_POINTING_DEFAULT_MOVE_VAL 3000
 #define ZMK_POINTING_DEFAULT_SCRL_VAL 80
 
 #include <dt-bindings/zmk/pointing.h>
@@ -128,7 +128,7 @@
 
             >;
             sensor-bindings = <&mouse_scroll SCRL_UP SCRL_DOWN &mouse_scroll SCRL_LEFT SCRL_RIGHT>;
+
         };
     };
 };
-

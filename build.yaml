@@ -26,5 +26,5 @@ include:
   - board: nice_nano_v2
     shield: caon nice_oled
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
-#   snippet: zmk-usb-logging # Enable Logging When needed
+#   cmake-args: -DCONFIG_ZMK_STUDIO=y     #already done in .conf
+#   snippet: zmk-usb-logging              # Enable Logging When needed
