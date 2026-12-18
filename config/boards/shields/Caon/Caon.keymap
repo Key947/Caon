@@ -84,7 +84,7 @@
                 &kp TAB          &kp DEL         &kp UP          &kp BSPC       &kp PSCRN       &kp HOME        &kp Y       &kp U       &kp I       &kp O       &kp P       &none       &none        &none          &mkp MB3
                 &kp CAPS         &kp LEFT        &kp DOWN        &kp RIGHT      &kp RET         &kp END         &kp H       &kp J       &kp K       &kp L       &none       &none       &none        &none          &none
                 &kp LSHIFT       &kp LSHIFT      &kp C_VOL_DN    &kp C_VOL_UP   &kp C_MUTE      &none           &kp B       &kp N       &kp M       &none       &none       &none       &none        &none          &none
-                &kp LCTRL        &kp LGUI        &none           &none          &none           &mkp MB1        &none       &none       &none       &none       &none       &kp LCTRL   &none        &none          &none
+                &kp LCTRL        &kp LGUI        &none           &none          &none           &none           &none       &none       &none       &none       &none       &kp LCTRL   &none        &none          &none
 
             >;
             sensor-bindings = <&mouse_scroll SCRL_UP SCRL_DOWN &mouse_scroll SCRL_LEFT SCRL_RIGHT>;
@@ -124,7 +124,7 @@
                 &kp TAB          &mkp MB1        &mmv MOVE_UP     &mkp MB2          &none           &none           &none       &none       &none       &none       &none       &none       &none        &none          &mkp MB4
                 &kp CAPS         &mmv MOVE_LEFT  &mmv MOVE_DOWN   &mmv MOVE_RIGHT   &mkp MB3        &none           &none       &none       &none       &none       &none       &none       &none        &none          &mkp MB5
                 &kp LSHIFT       &kp LSHIFT      &mkp MB4         &mkp MB5          &none           &none           &none       &none       &none       &none       &none       &none       &none        &none          &none
-                &kp LCTRL        &kp LGUI        &none            &none             &none           &none           &none       &to 1       &none       &none       &none       &none       &none        &none          &none
+                &kp LCTRL        &kp LGUI        &none            &none             &none           &none           &none       &to 0       &none       &none       &none       &none       &none        &none          &none
 
             >;
             sensor-bindings = <&mouse_scroll SCRL_UP SCRL_DOWN &mouse_scroll SCRL_LEFT SCRL_RIGHT>;
