@@ -15,6 +15,6 @@ manifest:
   # McTech OLED (Personal Fork)
     - name: zmk-nice-oled
       remote: Key947
-      revision: main
+      revision: Test    # was: main
   self:
     path: config
