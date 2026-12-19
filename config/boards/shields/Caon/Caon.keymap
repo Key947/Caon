@@ -120,7 +120,7 @@
                 // LSHFT         LSHFT           Z                X                 C               V               B           N           M           ,           .           /           SHIFT        ↑              (Unused)
                 // LCTRL         WIN             FN               ALT               SPC             SPC             SPC         SPC         SPC         FN          `           DEL         ←            ↓              →
 
-                &bt BT_CLR       &bt BT_SEL 0    &bt BT_SEL 1     &bt BT_SEL 2      &bt BT_SEL 3    &bt BT_SEL 4    &nclk 4     &nclk 0     &nclk 1     &nclk 2     &nclk 3     &none       &none        &none          &none
+                &bt BT_CLR       &bt BT_SEL 0    &bt BT_SEL 1     &bt BT_SEL 2      &bt BT_SEL 3    &bt BT_SEL 4    &nclk 0     &nclk 1     &nclk 2     &nclk 3     &nclk 4     &nclk 5     &none        &none          &none
                 &kp TAB          &mkp MB1        &mmv MOVE_UP     &mkp MB2          &none           &none           &none       &none       &none       &none       &none       &none       &none        &none          &mkp MB4
                 &kp CAPS         &mmv MOVE_LEFT  &mmv MOVE_DOWN   &mmv MOVE_RIGHT   &mkp MB3        &none           &none       &none       &none       &none       &none       &none       &none        &none          &mkp MB5
                 &kp LSHIFT       &kp LSHIFT      &mkp MB4         &mkp MB5          &none           &none           &none       &none       &none       &none       &none       &none       &none        &none          &none
